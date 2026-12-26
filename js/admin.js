@@ -175,7 +175,7 @@
     {
       id: "demo-blog-3",
       title: "LOCAL",
-      seo_title: "Everyday Village Life in Upper Himachal and Uttarakhand",
+      seo_title: "Everyday Village Life in Kumaon and Garhwal, Uttarakhand",
       site: "Main site",
       category: "Village Life",
       status: "published",
@@ -592,7 +592,7 @@
           name: "Rohit Verma",
           email: "rohit.verma@example.com",
           phone: "+91 98765 43210",
-          destination: "Spiti & Pin Valley",
+          destination: "Valley of Flowers & Auli",
           trip_type: "Custom Road Trip",
           travelers: "4 Adults",
           start_date: "2026-11-20",
@@ -608,7 +608,7 @@
           name: "Ananya Sharma",
           email: "ananya.s@example.com",
           phone: "+91 98112 34567",
-          destination: "Tirthan & Jibhi",
+          destination: "Har Ki Dun & Sankri",
           trip_type: "Wellness & Nature",
           travelers: "2 Adults",
           start_date: "2026-12-05",
@@ -629,9 +629,9 @@
           phone: "+91 99200 11223",
           travel_date: "Dec 2026",
           travellers: 2,
-          interested: "Kashmir Winter Stay",
+          interested: "Auli Winter Stay Concept",
           budget: "₹60,000",
-          message: "Is Pahalgam accessible during early winter snow? Please share details.",
+          message: "Is Auli accessible during early winter snow? Please share verified stay details.",
           status: "new",
           created_at: "2026-11-11T16:45:00Z"
         }

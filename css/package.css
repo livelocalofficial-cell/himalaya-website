@@ -113,11 +113,23 @@
 
     font-size: clamp(48px, 6vw, 82px);
 
-    font-weight: 500;
+    font-weight: 400;
 
-    line-height: 0.85;
+    line-height: 1.02;
 
-    letter-spacing: -6px;
+    letter-spacing: -1.5px;
+}
+
+.package-hero-content p.package-hero-desc {
+    max-width: 550px;
+    margin: 28px 0 0 0;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0;
+    text-transform: none;
+    color: rgba(255, 255, 255, 0.86);
 }
 
 

@@ -338,14 +338,18 @@
             ctaLabel: "PLAN YOUR VALLEY OF FLOWERS JOURNEY"
         },
         "kinnaur-food-culture": {
-            type: "experience", title: "Stories, Food & Traditions of Kinnaur", category: "FOOD & CULTURE • KINNAUR",
-            image: "images/k1.jpg", imageAlt: "Kinnaur landscape in the Himalayas",
+            type: "experience",
+            title: "Stories, Food & Traditions of Uttarakhand",
+            seoTitle: "Uttarakhand Food & Culture | Stories & Local Traditions",
+            metaDescription: "Meet local families in Uttarakhand, taste traditional Pahadi dishes and discover the stories, customs and everyday heritage of Kumaon and Garhwal.",
+            category: "FOOD & CULTURE • UTTARAKHAND",
+            image: "images/k1.jpg", imageAlt: "Traditional mountain landscape and village life in Uttarakhand",
             gallery: ["images/pexels-zen-chung-5528993.jpg", "images/pexels-kolkatarchobiwala-37151443.jpg"],
-            meta: "Kinnaur, Himachal Pradesh · Flexible itinerary", place: "Kinnaur, Himachal Pradesh", length: "Flexible", style: "Food, culture and local encounters",
+            meta: "Kumaon & Garhwal, Uttarakhand · Flexible itinerary", place: "Uttarakhand", length: "Flexible", style: "Food, culture and local encounters",
             price: "Ask for a quote", categoryLine: "FOOD • CULTURE • PEOPLE",
             headline: "Taste the place. Hear the stories behind it.",
-            description: "Meet local families, taste traditional Himalayan food and discover the stories and traditions of Kinnauri communities. This experience makes room for conversation, seasonal ingredients and the everyday customs that give the region its character.",
-            highlights: ["A closer look at local ingredients and home cooking", "Conversations with hosts about customs and community life", "A relaxed introduction to Kinnaur’s food and culture"]
+            description: "Meet local families, taste traditional Pahadi food and discover the stories and traditions of Uttarakhand communities. This experience makes room for conversation, seasonal ingredients and the everyday customs that give Kumaon and Garhwal their character.",
+            highlights: ["A closer look at local Uttarakhand ingredients and home cooking", "Conversations with hosts about customs and mountain community life", "A relaxed introduction to Pahadi food and culture"]
         },
         "uttarakhand-village-day": {
             type: "experience", title: "A Day in a Himalayan Village", category: "LOCAL LIFE • UTTARAKHAND",
@@ -358,54 +362,233 @@
             highlights: ["A relaxed walk through a living mountain village", "Stories and everyday insights from a local host", "Time to pause, enjoy a local meal and take in the landscape"]
         },
         "mountain-family-homestay": {
-            type: "stay", title: "Pahadi Family Homestay", category: "HOMESTAY • UTTARAKHAND",
-            image: "images/pexels-dxaxoxfz-16153351.jpg", imageAlt: "A welcoming Pahadi family homestay in Uttarakhand",
+            type: "stay",
+            title: "Mountain Family Homestay – Feel at Home in the Himalayas",
+            seoTitle: "Mountain Family Homestay Uttarakhand | Local Village Stay",
+            metaDescription: "Discover a family-style homestay experience in Uttarakhand with local hospitality, mountain surroundings and opportunities to experience everyday village life.",
+            category: "HOMESTAY • UTTARAKHAND",
+            image: "images/pexels-dxaxoxfz-16153351.jpg", imageAlt: "A welcoming mountain family homestay setting in Uttarakhand",
             gallery: ["images/pexels-llizzk-18276996.jpg", "images/pexels-dqnguyen15-31385779.jpg"],
-            meta: "Uttarakhand · From ₹1,800 / night", place: "Uttarakhand", length: "From ₹1,800 / night", style: "Family-run homestay",
-            price: "₹1,800 / night", categoryLine: "A LOCAL STAY • HOMEMADE FOOD",
-            headline: "Wake up to forest views and a Pahadi family welcome.",
-            description: "Wake up to forest views, homemade Pahadi food and the warmth of a local mountain family in Uttarakhand. This simple, welcoming stay gives you a comfortable base for exploring village trails and mountain life at your own pace.",
-            highlights: ["A warm welcome from a local Pahadi family in Uttarakhand", "Home-cooked regional meals inspired by local ingredients", "Forest views and a restful base for nearby village walks"]
+            meta: "Uttarakhand · Enquire for rates & availability", place: "Uttarakhand", length: "Flexible stay", style: "Family-style village homestay",
+            price: "Enquire for availability", categoryLine: "A LOCAL STAY • UTTARAKHAND",
+            headline: "Feel at Home in the Himalayas",
+            description: "A homestay can offer a different way to experience the mountains. Instead of staying only for a view, spend time in a local setting, enjoy home-style food where offered and learn about the everyday rhythm of life in Uttarakhand.",
+            paragraphs: [
+                "A homestay can offer a different way to experience the mountains. Instead of staying only for a view, spend time in a local setting, enjoy home-style food where offered and learn about the everyday rhythm of life in Uttarakhand. This page introduces the kind of welcoming, locally connected stay we want travellers to discover."
+            ],
+            highlightsTitle: "What Makes It Special",
+            highlights: [
+                { label: "A more personal stay", text: "Experience the warmth of a home-style setting and learn about local customs and everyday life, depending on the host and property." },
+                { label: "Food & local flavours", text: "Ask about freshly prepared meals and regional dishes. Menus, meal timings and dietary options must be confirmed with the host." },
+                { label: "Explore the surroundings", text: "Enjoy nearby village paths, nature walks and local places of interest where accessible and appropriate." }
+            ],
+            sections: [
+                {
+                    heading: "Suitable for",
+                    bullets: [
+                        "Families looking for a relaxed mountain break",
+                        "Couples and solo travellers interested in local culture",
+                        "Travellers who prefer homely stays over large hotels",
+                        "Visitors planning a longer stay"
+                    ]
+                },
+                {
+                    heading: "Property details to confirm",
+                    paragraphs: [
+                        "Before booking, confirm the exact location, room facilities, attached bathroom, meals, heating, hot water, parking, network coverage, internet availability, accessibility and cancellation terms."
+                    ]
+                }
+            ],
+            ctaHeading: "Enquire About a Mountain Homestay",
+            ctaNote: "Share your travel dates and preferences to check verified homestay options and availability in Uttarakhand.",
+            ctaLabel: "Enquire About a Mountain Homestay"
         },
         "spiti-valley-cabin": {
-            type: "stay", title: "Auli Mountain Cabin", category: "MOUNTAIN CABIN • AULI",
-            image: "images/pexels-sinileunen-5823125.jpg", imageAlt: "Mountain cabin in Auli, Uttarakhand",
+            type: "stay",
+            title: "Auli Mountain Cabin – A Mountain Escape in Uttarakhand",
+            seoTitle: "Auli Stay Uttarakhand | Mountain Cabin & Himalayan Views",
+            metaDescription: "Explore a mountain stay concept in Auli, Uttarakhand, with access to Himalayan scenery, outdoor experiences and nearby destinations.",
+            category: "MOUNTAIN CABIN • AULI",
+            image: "images/pexels-sinileunen-5823125.jpg", imageAlt: "Scenic mountain landscapes in Auli, Garhwal, Uttarakhand",
             gallery: ["images/h1.jpg", "images/pexels-simarphotos-23476480.jpg"],
-            meta: "Auli, Uttarakhand · From ₹2,400 / night", place: "Auli, Uttarakhand", length: "From ₹2,400 / night", style: "Quiet mountain cabin",
-            price: "₹2,400 / night", categoryLine: "A QUIET BASE • AULI, UTTARAKHAND",
-            headline: "Space, stillness and panoramic Himalayan views.",
-            description: "A peaceful mountain cabin surrounded by dramatic Himalayan peaks, crisp mountain air and the quiet charm of Auli, Uttarakhand. Return from your day outdoors to a warm, comfortable stay and calm evenings under clear mountain skies.",
-            highlights: ["A quiet mountain cabin with open Himalayan views in Auli", "A comfortable base for exploring nearby trails and villages", "Clear evening skies and room to slow down in Uttarakhand"]
+            meta: "Auli, Uttarakhand · Concept stay, enquire for availability", place: "Auli, Uttarakhand", length: "Flexible stay", style: "Mountain cabin escape concept",
+            price: "Enquire for availability", categoryLine: "GARHWAL HIMALAYAS • AULI, UTTARAKHAND",
+            headline: "A Mountain Escape in Uttarakhand",
+            description: "Auli is a mountain destination in Uttarakhand known for its wide Himalayan views and seasonal snow landscapes. It attracts travellers who enjoy mountain scenery, outdoor activities and time in the higher reaches of the Garhwal region.",
+            paragraphs: [
+                "Auli is a mountain destination in Uttarakhand known for its wide Himalayan views and seasonal snow landscapes. It attracts travellers who enjoy mountain scenery, outdoor activities and time in the higher reaches of the Garhwal region. This page is for travellers considering a cosy mountain-style stay in the Auli area."
+            ],
+            highlightsTitle: "Things to explore",
+            highlights: [
+                "Mountain viewpoints and scenic surroundings",
+                "Seasonal snow experiences when conditions permit",
+                "Nearby Joshimath and local markets",
+                "Outdoor activities offered by authorised local providers",
+                "Photography and relaxed time in the mountains"
+            ],
+            sections: [
+                {
+                    heading: "The mountain setting",
+                    paragraphs: [
+                        "Enjoy the atmosphere of the Garhwal Himalayas and explore the Auli area according to the season, weather and local conditions."
+                    ]
+                },
+                {
+                    heading: "Who may enjoy this stay?",
+                    paragraphs: [
+                        "Nature lovers, couples, families and travellers looking for a mountain base near Auli."
+                    ]
+                },
+                {
+                    heading: "Before booking",
+                    paragraphs: [
+                        "Confirm the actual property address, road and seasonal access, heating, hot water, meals, parking, room facilities, power backup, network coverage and availability. Snowfall and activity access cannot be guaranteed."
+                    ]
+                }
+            ],
+            ctaHeading: "Enquire About an Auli Stay",
+            ctaNote: "This is a proposed Uttarakhand stay concept. Contact us to check real property options, facilities and availability near Auli.",
+            ctaLabel: "Enquire About an Auli Stay"
         },
         "kinnaur-orchard-stay": {
-            type: "stay", title: "Mukteshwar Orchard Stay", category: "VILLAGE STAY • MUKTESHWAR",
-            image: "images/pexels-zen-chung-5528993.jpg", imageAlt: "Orchard stay in Mukteshwar, Uttarakhand",
+            type: "stay",
+            title: "Mukteshwar Orchard Homestay – A Peaceful Kumaon Stay",
+            seoTitle: "Mukteshwar Homestay | Orchard & Mountain Stay in Uttarakhand",
+            metaDescription: "Explore the idea of a peaceful Mukteshwar stay in Uttarakhand, with mountain surroundings, orchard landscapes and access to Kumaon experiences.",
+            category: "VILLAGE STAY • MUKTESHWAR",
+            image: "images/pexels-zen-chung-5528993.jpg", imageAlt: "Orchard and hill surroundings in Mukteshwar, Kumaon, Uttarakhand",
             gallery: ["images/k1.jpg", "images/pexels-kolkatarchobiwala-37151443.jpg"],
-            meta: "Mukteshwar, Uttarakhand · From ₹2,000 / night", place: "Mukteshwar, Uttarakhand", length: "From ₹2,000 / night", style: "Village orchard stay",
-            price: "₹2,000 / night", categoryLine: "SEASONAL ORCHARDS • MUKTESHWAR",
-            headline: "A slower stay beneath the orchard trees of Mukteshwar.",
-            description: "Experience slow village life surrounded by fruit orchards, mountain views and local Kumaoni traditions in Mukteshwar, Uttarakhand. Spend your days close to the landscape, enjoy a welcoming local stay and let the village rhythm set the pace.",
-            highlights: ["A village setting among Mukteshwar’s seasonal orchards", "Local Kumaoni hosts and a slower daily rhythm", "Mountain views and home-cooked regional food"]
+            meta: "Mukteshwar, Uttarakhand · Concept stay, enquire for availability", place: "Mukteshwar, Uttarakhand", length: "Flexible stay", style: "Peaceful Kumaon orchard stay concept",
+            price: "Enquire for availability", categoryLine: "KUMAON • MUKTESHWAR, UTTARAKHAND",
+            headline: "A Peaceful Kumaon Stay",
+            description: "Imagine waking up to fresh mountain air, quiet surroundings and views of the Kumaon hills. Mukteshwar is known for its peaceful atmosphere, forested slopes and scenic Himalayan views.",
+            paragraphs: [
+                "Imagine waking up to fresh mountain air, quiet surroundings and views of the Kumaon hills. Mukteshwar is known for its peaceful atmosphere, forested slopes and scenic Himalayan views. This stay page is designed for travellers looking for a relaxed base from which to enjoy the region at an unhurried pace."
+            ],
+            highlightsTitle: "Things to experience nearby",
+            highlights: [
+                "Enjoy the mountain scenery and fresh air",
+                "Explore local village roads and nearby viewpoints",
+                "Discover Kumaoni food and local culture where available",
+                "Take gentle nature walks where routes are suitable",
+                "Use the stay as a base for exploring nearby Kumaon destinations"
+            ],
+            sections: [
+                {
+                    heading: "The setting",
+                    paragraphs: [
+                        "Mukteshwar offers a mix of mountain views, forest surroundings, village roads and a slower hill-town rhythm. Orchard views and access depend on the actual property selected."
+                    ]
+                },
+                {
+                    heading: "Who may enjoy this stay?",
+                    paragraphs: [
+                        "Couples, families, solo travellers and nature lovers looking for a quieter mountain break."
+                    ]
+                },
+                {
+                    heading: "Before booking",
+                    paragraphs: [
+                        "Confirm the exact property location, room type, meals, heating, hot water, road access, parking, mobile network and availability directly. Do not assume orchard access or a particular view without property confirmation."
+                    ]
+                }
+            ],
+            ctaHeading: "Enquire About a Mukteshwar Stay",
+            ctaNote: "This is a proposed Uttarakhand stay concept. Contact us to check confirmed host properties, photos, facilities and booking terms.",
+            ctaLabel: "Enquire About a Mukteshwar Stay"
         },
         "uttarakhand-forest-retreat": {
-            type: "stay", title: "A Slow Stay in the Forest", category: "FOREST RETREAT • UTTARAKHAND",
-            image: "images/pexels-agung-gnuga-1116188-34182906.jpg", imageAlt: "Forest retreat in Uttarakhand",
+            type: "stay",
+            title: "Uttarakhand Forest Retreat – Find Your Quiet in Nature",
+            seoTitle: "Uttarakhand Forest Retreat | Peaceful Nature Stay in the Himalayas",
+            metaDescription: "Explore a peaceful nature stay in Uttarakhand with forest surroundings, mountain air and opportunities for slow travel and outdoor exploration.",
+            category: "FOREST RETREAT • UTTARAKHAND",
+            image: "images/pexels-agung-gnuga-1116188-34182906.jpg", imageAlt: "Peaceful forest surroundings in Uttarakhand",
             gallery: ["images/pexels-sagargnawali-33575347.jpg", "images/pexels-yogendras31-10782850.jpg"],
-            meta: "Uttarakhand · From ₹2,200 / night", place: "Uttarakhand", length: "From ₹2,200 / night", style: "Forest-side retreat",
-            price: "₹2,200 / night", categoryLine: "FOREST AIR • QUIET MORNINGS",
-            headline: "Let the forest set the pace of your stay.",
-            description: "Spend quiet mornings among pine forests, mountain air and peaceful Himalayan landscapes. This retreat is a simple place to rest, take short walks and reconnect with the calm of the hills.",
-            highlights: ["A peaceful setting close to forest trails", "Quiet mornings and open mountain air", "A restful base for exploring Uttarakhand nearby"]
+            meta: "Uttarakhand · Enquire for rates & availability", place: "Uttarakhand", length: "Flexible stay", style: "Forest-side nature retreat",
+            price: "Enquire for availability", categoryLine: "NATURE STAY • UTTARAKHAND",
+            headline: "Find Your Quiet in Nature",
+            description: "Step away from busy routines and spend time in the natural surroundings of Uttarakhand. A forest-side retreat can offer space to slow down, enjoy fresh mountain air and explore nearby landscapes at a comfortable pace.",
+            paragraphs: [
+                "Step away from busy routines and spend time in the natural surroundings of Uttarakhand. A forest-side retreat can offer space to slow down, enjoy fresh mountain air and explore nearby landscapes at a comfortable pace. Whether you want a short break or a longer stay, choose a place that helps you reconnect with nature."
+            ],
+            highlightsTitle: "Experience Highlights",
+            highlights: [
+                { label: "Time in nature", text: "Enjoy the sounds and changing moods of the natural surroundings. The actual landscape and forest access depend on the property location." },
+                { label: "Slow days", text: "Make room for reading, resting, photography, gentle walks and time away from a packed schedule." },
+                { label: "Explore responsibly", text: "Follow local guidance, stay on permitted paths, avoid disturbing wildlife and take your waste back with you." }
+            ],
+            sections: [
+                {
+                    heading: "A stay for",
+                    bullets: [
+                        "Travellers looking for a quiet break",
+                        "Nature lovers and photographers",
+                        "Couples and families seeking time outdoors",
+                        "Remote workers, if reliable connectivity and workspace are confirmed"
+                    ]
+                },
+                {
+                    heading: "Before booking",
+                    paragraphs: [
+                        "Confirm the exact location, nearby road access, room facilities, meals, heating, hot water, power backup, internet and mobile network coverage, wildlife guidance and seasonal conditions."
+                    ]
+                }
+            ],
+            ctaHeading: "Enquire About a Forest Retreat",
+            ctaNote: "Share your preferred dates and requirements to confirm suitable nature-stay options in Uttarakhand.",
+            ctaLabel: "Enquire About a Forest Retreat"
         },
         "kinnaur-road-trip": {
-            type: "package", title: "Take the Long Way Through Kinnaur", category: "APPLE ORCHARDS • VILLAGE STAYS • CHANGING LANDSCAPES",
-            image: "images/k1.jpg", imageAlt: "Scenic view of Kinnaur valley road and mountains",
+            type: "package",
+            title: "Kumaon Mountain Road Trip – Discover a Different Side of Uttarakhand",
+            seoTitle: "Kumaon Road Trip Package | Explore Mountains & Villages in Uttarakhand",
+            metaDescription: "Discover Kumaon through scenic mountain drives, traditional villages, peaceful stays, forests and beautiful Himalayan landscapes in Uttarakhand.",
+            category: "ROAD TRIP • KUMAON • UTTARAKHAND",
+            image: "images/k1.jpg", imageAlt: "Scenic mountain roads and pine forests of Kumaon, Uttarakhand",
             gallery: ["images/pexels-zen-chung-5528993.jpg", "images/h5.jpg"],
-            meta: "Kinnaur, Himachal Pradesh · 6 days", place: "Kinnaur, Himachal Pradesh", length: "6 days", style: "Scenic road trip and village encounters",
-            price: "Ask for a quote", categoryLine: "SIX DAYS • KINNAUR VALLEY",
-            headline: "Stop at little villages, drive past apple orchards and take in the changing landscapes.",
-            description: "Stop at the little villages along the way, drive past apple orchards, meet the locals and take in the changing landscapes. Kinnaur is the kind of place where you'll probably want to stop more often than you planned.",
-            highlights: ["Winding valley roads past apple orchards", "Warm village stays and encounters with local hosts", "Time to stop and explore whenever the view invites you"]
+            meta: "Kumaon, Uttarakhand · Customisable duration", place: "Kumaon, Uttarakhand", length: "Customisable", style: "Relaxed mountain road journey",
+            price: "Ask for a quote", categoryLine: "KUMAON ROAD TRIP • UTTARAKHAND",
+            headline: "Discover a Different Side of Uttarakhand",
+            description: "Kumaon offers a beautiful mix of mountain landscapes, pine forests, traditional villages and peaceful hill destinations. This road journey is for travellers who enjoy discovering the mountains slowly.",
+            paragraphs: [
+                "Kumaon offers a beautiful mix of mountain landscapes, pine forests, traditional villages and peaceful hill destinations. This road journey is for travellers who enjoy discovering the mountains slowly. Drive through scenic routes, stop at viewpoints, explore local settlements and spend time surrounded by nature."
+            ],
+            highlightsTitle: "Journey highlights",
+            highlights: [
+                "Scenic mountain road trips",
+                "Pine and oak forest surroundings",
+                "Traditional Kumaoni villages",
+                "Local food and cultural experiences",
+                "Homestay options, subject to confirmation",
+                "Photography and nature stops"
+            ],
+            sections: [
+                {
+                    heading: "Places Along the Journey",
+                    bullets: [
+                        "Mukteshwar — Known for Himalayan views, forest surroundings and a peaceful mountain atmosphere.",
+                        "Almora — Discover traditional Kumaoni culture, local markets, mountain views and heritage.",
+                        "Ranikhet — A hill destination known for pine forests, open landscapes and scenic surroundings.",
+                        "Binsar — Explore forest landscapes and mountain views in and around the Binsar region."
+                    ]
+                },
+                {
+                    heading: "Who is this journey for?",
+                    paragraphs: [
+                        "Suitable for couples, families, friends, nature lovers and travellers who prefer relaxed road trips over rushed sightseeing."
+                    ]
+                },
+                {
+                    heading: "Travel information",
+                    paragraphs: [
+                        "The final route, stops and duration should be customised around road conditions, weather, travel dates and confirmed accommodation."
+                    ]
+                }
+            ],
+            ctaHeading: "Plan Your Kumaon Road Trip",
+            ctaNote: "Share your preferred dates and group size so we can suggest a customised Kumaon road journey.",
+            ctaLabel: "Plan Your Kumaon Road Trip"
         },
         "kumaon-explorer": {
             type: "package", title: "Kumaon Explorer", category: "NATURE • VILLAGE STAY • LOCAL FOOD",
@@ -418,54 +601,230 @@
             highlights: ["Four days for village life and scenic local routes", "Thoughtful stays and regional food along the journey", "Time to explore Turna, Sonmeri Chowk and nearby places"]
         },
         "garhwal-explore": {
-            type: "package", title: "Garhwal Explore", category: "ALPINE TRAILS • VILLAGE STAYS",
-            image: "images/pexels-photo-25490373.jpg", imageAlt: "Himalayan alpine landscape in Garhwal",
+            type: "package",
+            title: "Explore Garhwal – Discover the Heart of Uttarakhand",
+            seoTitle: "Garhwal Uttarakhand Tour Package | Explore Himalayan Valleys & Culture",
+            metaDescription: "Explore Garhwal in Uttarakhand through mountain landscapes, traditional villages, rivers, temples, nature experiences and local culture.",
+            category: "VALLEYS • VILLAGES • CULTURE",
+            image: "images/pexels-photo-25490373.jpg", imageAlt: "Himalayan valleys and mountains in Garhwal, Uttarakhand",
             gallery: ["images/pexels-lexi-orizio-2147739941-29753864.jpg", "images/pexels-ex-route-adventures-656223369-20282345.jpg"],
-            meta: "Garhwal, Uttarakhand · 5 days", place: "Garhwal Himalayas", length: "5 days", style: "Blooming trails and village stays",
-            price: "Ask for a quote", categoryLine: "FIVE DAYS • ALPINE VIEWS",
-            headline: "Make room for the trail and the villages around it.",
-            description: "Blooming trails, alpine views and peaceful village stays shape this five-day Himalayan journey through Garhwal. Build in time to enjoy the landscape and local hospitality between walks, with a pace that lets the route unfold naturally.",
-            highlights: ["Five days around seasonal mountain scenery", "Alpine walks paired with restful village stays", "A thoughtful pace with time to enjoy the route"]
+            meta: "Garhwal, Uttarakhand · Customisable duration", place: "Garhwal, Uttarakhand", length: "Customisable", style: "Scenic valleys, culture and nature",
+            price: "Ask for a quote", categoryLine: "GARHWAL • UTTARAKHAND",
+            headline: "Discover the Heart of Uttarakhand",
+            description: "Garhwal is a Himalayan region of Uttarakhand known for its mountain valleys, rivers, forests, spiritual destinations and traditional villages.",
+            paragraphs: [
+                "Garhwal is a Himalayan region of Uttarakhand known for its mountain valleys, rivers, forests, spiritual destinations and traditional villages. This journey brings together different sides of the region: scenic mountain roads, local culture, nature and the quieter side of Himalayan travel."
+            ],
+            highlightsTitle: "Experience highlights",
+            highlights: [
+                "Scenic Garhwal mountain journeys",
+                "Traditional village surroundings",
+                "Local food and cultural experiences",
+                "River and forest landscapes",
+                "Opportunities for trekking and nature exploration",
+                "Time to experience Uttarakhand beyond busy tourist centres"
+            ],
+            sections: [
+                {
+                    heading: "What You Will Discover",
+                    bullets: [
+                        "Mountain Landscapes — Discover mountain views, valleys, rivers and changing Himalayan scenery.",
+                        "Traditional Villages — Spend time around local settlements and learn about the lifestyle, architecture and traditions of mountain communities.",
+                        "Spiritual Heritage — Explore temples and sacred destinations that form an important part of Garhwal’s cultural identity.",
+                        "Nature & Outdoor Experiences — Enjoy nature walks, photography, scenic drives and outdoor activities, depending on the destination, season and local availability."
+                    ]
+                },
+                {
+                    heading: "Plan your route",
+                    paragraphs: [
+                        "The final route and experiences can be planned around your travel dates, interests, fitness, weather and available local arrangements."
+                    ]
+                }
+            ],
+            ctaHeading: "Explore Garhwal With Us",
+            ctaNote: "Tell us your dates and interests to shape a Garhwal itinerary suited to your pace.",
+            ctaLabel: "Explore Garhwal With Us"
         },
         "valley-of-flowers": {
-            type: "package", title: "Valley of Flowers", category: "ALPINE TRAILS • VILLAGE STAYS",
-            image: "images/pexels-photo-25490373.jpg", imageAlt: "Himalayan alpine landscape near Valley of Flowers",
+            type: "package",
+            title: "Discover the Valley of Flowers – Nature at Its Most Beautiful",
+            seoTitle: "Valley of Flowers Uttarakhand Tour | Trekking & Nature Experience",
+            metaDescription: "Experience the Valley of Flowers in Uttarakhand with beautiful Himalayan trails, seasonal alpine flowers and breathtaking natural scenery.",
+            category: "DESTINATION • NATURE EXPERIENCE",
+            image: "images/pexels-photo-25490373.jpg", imageAlt: "Alpine meadows and flowers at Valley of Flowers, Uttarakhand",
             gallery: ["images/pexels-lexi-orizio-2147739941-29753864.jpg", "images/pexels-ex-route-adventures-656223369-20282345.jpg"],
-            meta: "Uttarakhand · 5 days", place: "Uttarakhand Himalayas", length: "5 days", style: "Blooming trails and village stays",
-            price: "Ask for a quote", categoryLine: "FIVE DAYS • ALPINE VIEWS",
-            headline: "Make room for the trail and the villages around it.",
-            description: "Blooming trails, alpine views and peaceful village stays shape this five-day Himalayan journey. Build in time to enjoy the landscape and local hospitality between walks, with a pace that lets the route unfold naturally.",
-            highlights: ["Five days around seasonal mountain scenery", "Alpine walks paired with restful village stays", "A thoughtful pace with time to enjoy the route"]
+            meta: "Chamoli, Garhwal, Uttarakhand · Seasonal destination", place: "Valley of Flowers, Uttarakhand", length: "Seasonal (summer & monsoon)", style: "Nature-led destination experience",
+            price: "Enquire for details", categoryLine: "NATURE EXPERIENCE • UNESCO HERITAGE SITE",
+            headline: "Nature at Its Most Beautiful",
+            description: "The Valley of Flowers is a remarkable destination for anyone who loves nature and the mountains. Located in Uttarakhand’s Garhwal Himalayas, this UNESCO World Heritage Site is known for its diverse alpine flowers and spectacular natural surroundings.",
+            paragraphs: [
+                "The Valley of Flowers is a remarkable destination for anyone who loves nature and the mountains. Located in Uttarakhand’s Garhwal Himalayas, this UNESCO World Heritage Site is known for its diverse alpine flowers and spectacular natural surroundings. During the flowering season, the valley becomes a landscape of colour, surrounded by mountains and flowing streams.",
+                "What makes it special: The valley’s seasonal flowers, high-altitude meadows, mountain scenery and rich natural environment make it a memorable destination for nature lovers."
+            ],
+            highlightsTitle: "Experience highlights",
+            highlights: [
+                "Explore the Valley of Flowers National Park",
+                "Walk through Himalayan landscapes",
+                "Discover seasonal alpine flowers",
+                "Enjoy photography and nature observation",
+                "Experience the Garhwal Himalayan setting",
+                "Consider an optional Hemkund Sahib visit, depending on conditions and traveller suitability"
+            ],
+            sections: [
+                {
+                    heading: "Best time to visit",
+                    paragraphs: [
+                        "The valley is generally accessible during the summer and monsoon season, with flowering typically at its best during the monsoon months. Actual flowering and access depend on yearly weather and official conditions."
+                    ]
+                },
+                {
+                    heading: "Before you go",
+                    paragraphs: [
+                        "This journey involves trekking. Comfortable walking shoes, suitable clothing and physical preparation are important. Park access, opening dates and trail conditions should be confirmed before travel."
+                    ]
+                }
+            ],
+            ctaHeading: "Plan Your Valley of Flowers Trip",
+            ctaNote: "Get destination guidance and check seasonal access for your preferred dates.",
+            ctaLabel: "Plan Your Valley of Flowers Trip"
         },
         "char-dham-yatra": {
-            type: "package", title: "Char Dham Yatra", category: "SPIRITUAL JOURNEY • LOCAL INSIGHTS",
-            image: "images/pexels-urtimud-89-76108288-32261676.jpg", imageAlt: "Himalayan peaks on a Char Dham journey",
+            type: "package",
+            title: "Char Dham Yatra – A Sacred Journey Through Uttarakhand",
+            seoTitle: "Char Dham Yatra Package Uttarakhand | Yamunotri, Gangotri, Kedarnath & Badrinath",
+            metaDescription: "Explore the sacred Char Dham of Uttarakhand – Yamunotri, Gangotri, Kedarnath and Badrinath – with a thoughtfully planned Himalayan pilgrimage.",
+            category: "SPIRITUAL JOURNEY • GARHWAL",
+            image: "images/pexels-urtimud-89-76108288-32261676.jpg", imageAlt: "Himalayan peaks on the Char Dham Yatra route in Uttarakhand",
             gallery: ["images/pexels-yogendras31-10782850.jpg", "images/pexels-agung-gnuga-1116188-34182906.jpg"],
-            meta: "Uttarakhand · 7 days", place: "Uttarakhand Himalayas", length: "7 days", style: "A considered pilgrimage journey",
-            price: "Ask for a quote", categoryLine: "SEVEN DAYS • LOCAL SUPPORT",
-            headline: "A sacred journey, with care in every detail.",
-            description: "Travel through the Uttarakhand Himalayas on a seven-day pilgrimage with local insights and comfortable stays. The journey is planned with room for the route, the people you meet and the meaning of each place.",
-            highlights: ["A seven-day itinerary planned around the pilgrimage route", "Comfortable stays and local support along the way", "Cultural context and considered travel between destinations"]
+            meta: "Garhwal Himalayas, Uttarakhand · Customisable pilgrimage", place: "Uttarakhand Himalayas", length: "Customisable", style: "Sacred Himalayan pilgrimage",
+            price: "Ask for a quote", categoryLine: "PILGRIMAGE • GARHWAL, UTTARAKHAND",
+            headline: "A Sacred Journey Through Uttarakhand",
+            description: "The Char Dham Yatra is one of India’s most meaningful spiritual journeys. Located in the Garhwal Himalayas of Uttarakhand, this pilgrimage connects four sacred destinations: Yamunotri, Gangotri, Kedarnath and Badrinath.",
+            paragraphs: [
+                "The Char Dham Yatra is one of India’s most meaningful spiritual journeys. Located in the Garhwal Himalayas of Uttarakhand, this pilgrimage connects four sacred destinations: Yamunotri, Gangotri, Kedarnath and Badrinath. Along the way, travellers experience mountain landscapes, river valleys, traditional settlements and the spiritual atmosphere of the Himalayas."
+            ],
+            highlightsTitle: "Journey highlights",
+            highlights: [
+                "Visit all four sacred pilgrimage destinations",
+                "Experience the spiritual heritage of Uttarakhand",
+                "Discover Himalayan rivers, valleys and mountain settlements",
+                "Learn about traditional pilgrimage culture",
+                "Enjoy the natural beauty of the Garhwal region"
+            ],
+            sections: [
+                {
+                    heading: "The Four Sacred Dhams",
+                    bullets: [
+                        "Yamunotri — The sacred source region associated with the River Yamuna, surrounded by mountain scenery and traditional pilgrimage routes.",
+                        "Gangotri — An important pilgrimage destination associated with the River Ganga and its Himalayan origins.",
+                        "Kedarnath — A sacred Shiva temple set in a dramatic Himalayan landscape. The temple is reached by a trek from Gaurikund.",
+                        "Badrinath — Dedicated to Lord Vishnu, Badrinath is an important pilgrimage destination in the Garhwal Himalayas."
+                    ]
+                },
+                {
+                    heading: "Before you travel",
+                    paragraphs: [
+                        "The route, duration, accommodation and transport arrangements depend on travel dates and availability. Kedarnath involves a trek, so consider your fitness and preparation. Temple opening dates, road conditions, weather and registration requirements must be checked before departure."
+                    ]
+                }
+            ],
+            ctaHeading: "Plan Your Char Dham Journey",
+            ctaNote: "Share your preferred dates and group details so we can help you plan a thoughtful Char Dham pilgrimage.",
+            ctaLabel: "Plan Your Char Dham Journey"
         },
         "tirthan-slow-escape": {
-            type: "package", title: "Kumaon Slow Escape", category: "FOREST WALKS • LOCAL FOOD • VILLAGE LIFE",
-            image: "images/pexels-beladiya-nikunj-742323377-37916083.jpg", imageAlt: "Kumaon landscape in Uttarakhand",
+            type: "package",
+            title: "Har Ki Dun – A Journey into Traditional Himalayan Village Life",
+            seoTitle: "Har Ki Dun Valley Trek & Village Experience | Uttarakhand",
+            metaDescription: "Explore Har Ki Dun Valley in Uttarakhand through Himalayan trekking trails, traditional villages, mountain landscapes and local culture.",
+            category: "TREKKING • VILLAGE LIFE • UTTARKASHI",
+            image: "images/pexels-beladiya-nikunj-742323377-37916083.jpg", imageAlt: "Har Ki Dun valley and Himalayan peaks in Uttarkashi, Uttarakhand",
             gallery: ["images/pexels-dqnguyen15-31385779.jpg", "images/pexels-hson-27582052.jpg"],
-            meta: "Kumaon, Uttarakhand · 3 days / 2 nights", place: "Kumaon, Uttarakhand", length: "3 days / 2 nights", style: "Forest walks and Kumaoni village life",
-            price: "₹8,999 / person", categoryLine: "THREE DAYS • TWO NIGHTS",
-            headline: "Let the forests, trails and villages of Kumaon set your rhythm.",
-            description: "Spend three unhurried days in Kumaon, Uttarakhand with forest walks, traditional Kumaoni food, peaceful mountain evenings and authentic village life. This short escape is designed to feel spacious, with time to connect with local hosts and landscapes.",
-            highlights: ["Forest walks and scenic mountain views in Kumaon", "Traditional Kumaoni food and two nights in a local stay", "A relaxed introduction to Uttarakhand’s village life"]
+            meta: "Har Ki Dun, Uttarkashi, Uttarakhand · Customisable trek", place: "Har Ki Dun, Uttarakhand", length: "Customisable", style: "Trekking and traditional village life",
+            price: "Ask for a quote", categoryLine: "HAR KI DUN VALLEY • UTTARKASHI",
+            headline: "A Journey into Traditional Himalayan Village Life",
+            description: "Har Ki Dun is a Himalayan valley in Uttarkashi district, surrounded by mountain peaks, forests, meadows and traditional settlements. The journey offers an opportunity to experience a quieter side of Uttarakhand.",
+            paragraphs: [
+                "Har Ki Dun is a Himalayan valley in Uttarkashi district, surrounded by mountain peaks, forests, meadows and traditional settlements. The journey offers an opportunity to experience a quieter side of Uttarakhand, where mountain landscapes and village life come together. It is ideal for travellers who enjoy trekking, nature and learning about Himalayan communities."
+            ],
+            highlightsTitle: "Journey highlights",
+            highlights: [
+                "Trekking through the Har Ki Dun region",
+                "Forest and riverside trails",
+                "Traditional village surroundings",
+                "Mountain and valley photography",
+                "Local food and hospitality where arranged"
+            ],
+            sections: [
+                {
+                    heading: "What You Will Experience",
+                    bullets: [
+                        "Himalayan Trekking — Explore mountain trails through forests, riverside paths and open landscapes.",
+                        "Traditional Villages — Discover the architecture, culture and everyday lifestyle of settlements in the region.",
+                        "Mountain Scenery — Enjoy views of Himalayan peaks, green meadows and beautiful valley landscapes.",
+                        "Local Experiences — Connect with the region through local food, hospitality and cultural interactions where available."
+                    ]
+                },
+                {
+                    heading: "Who should choose this journey?",
+                    paragraphs: [
+                        "Trekking and hiking enthusiasts, nature and photography lovers, travellers interested in village life and people seeking a mountain experience away from crowded destinations."
+                    ]
+                },
+                {
+                    heading: "Travel information",
+                    paragraphs: [
+                        "Har Ki Dun requires trekking and suitable physical preparation. Confirm route, duration, accommodation, permits if applicable and local arrangements before booking. Weather and trail conditions can change."
+                    ]
+                }
+            ],
+            ctaHeading: "Explore Har Ki Dun Valley",
+            ctaNote: "Contact us to confirm trek logistics, seasonal access and local arrangements for Har Ki Dun.",
+            ctaLabel: "Explore Har Ki Dun Valley"
         },
         "spiti-land-of-spiti": {
-            type: "package", title: "Har Ki Dun Himalayan Escape", category: "TRADITIONAL VILLAGES • ALPINE VALLEYS • GARHWAL",
-            image: "images/pexels-simarphotos-23476480.jpg", imageAlt: "Har Ki Dun Himalayan landscape in Uttarakhand",
+            type: "package",
+            title: "Valley of Flowers – A Himalayan Paradise in Uttarakhand",
+            seoTitle: "Valley of Flowers Trek Package Uttarakhand | Himalayan National Park",
+            metaDescription: "Discover the Valley of Flowers in Uttarakhand, a beautiful Himalayan landscape known for alpine flowers, mountain scenery and trekking experiences.",
+            category: "TREK PACKAGE • GARHWAL HIMALAYAS",
+            image: "images/pexels-simarphotos-23476480.jpg", imageAlt: "Valley of Flowers trek landscape in the Garhwal Himalayas, Uttarakhand",
             gallery: ["images/h1.jpg", "images/pexels-sinileunen-5823125.jpg"],
-            meta: "Har Ki Dun, Uttarkashi, Uttarakhand · 5 days / 4 nights", place: "Har Ki Dun, Uttarakhand", length: "5 days / 4 nights", style: "High-altitude villages and mountain trails",
-            price: "₹15,999 / person", categoryLine: "FIVE DAYS • FOUR NIGHTS",
-            headline: "Discover the timeless valley of Har Ki Dun.",
-            description: "Explore traditional Garhwali villages like Osla and Seema, dense mountain forests and breathtaking alpine landscapes of Har Ki Dun in Uttarakhand. The route balances scenic trekking with time to experience local culture and warm mountain hospitality.",
-            highlights: ["Traditional wooden villages and alpine valleys of Har Ki Dun", "Scenic trails starting from Sankri with local guidance", "Four nights on a considered five-day Uttarakhand journey"]
+            meta: "Valley of Flowers National Park, Uttarakhand · Seasonal trek package", place: "Valley of Flowers, Uttarakhand", length: "Seasonal trek package", style: "Guided trek & package planning",
+            price: "Ask for a quote", categoryLine: "TREK PACKAGE • GARHWAL, UTTARAKHAND",
+            headline: "A Himalayan Paradise in Uttarakhand",
+            description: "Hidden in the Garhwal Himalayas, the Valley of Flowers is one of Uttarakhand’s remarkable natural landscapes. Known for seasonal alpine flowers, green meadows, mountain streams and dramatic surroundings, this destination offers a memorable experience for nature lovers and trekking enthusiasts.",
+            paragraphs: [
+                "Hidden in the Garhwal Himalayas, the Valley of Flowers is one of Uttarakhand’s remarkable natural landscapes. Known for seasonal alpine flowers, green meadows, mountain streams and dramatic surroundings, this destination offers a memorable experience for nature lovers and trekking enthusiasts. The journey to the valley is as special as the destination itself."
+            ],
+            highlightsTitle: "Journey highlights",
+            highlights: [
+                "Trek to the Valley of Flowers",
+                "Explore Himalayan flora and natural landscapes",
+                "Photography and nature observation",
+                "Experience the beauty of the Garhwal Himalayas",
+                "Optional visit to Hemkund Sahib, subject to route, season and individual suitability"
+            ],
+            sections: [
+                {
+                    heading: "What Your Package Explores",
+                    bullets: [
+                        "Himalayan Flower Valley — Explore natural meadows and seasonal alpine flowers during the flowering season.",
+                        "Mountain Trails — Enjoy the trekking experience through beautiful Himalayan surroundings.",
+                        "Natural Landscapes — Discover mountain streams, waterfalls, green valleys and changing scenery.",
+                        "Local Culture — Experience the hospitality and mountain lifestyle of the surrounding Uttarakhand region where local arrangements are available."
+                    ]
+                },
+                {
+                    heading: "Important travel information",
+                    paragraphs: [
+                        "The Valley of Flowers is seasonal and generally visited during the summer and monsoon period; exact access and flowering conditions vary each year. The trek requires walking and physical preparation. Entry permissions, opening dates, weather and trail conditions must be checked before travel."
+                    ]
+                }
+            ],
+            ctaHeading: "Plan Your Valley of Flowers Journey",
+            ctaNote: "Share your dates and group details so we can help plan your Valley of Flowers trek package and check seasonal permissions.",
+            ctaLabel: "Plan Your Valley of Flowers Journey"
         }
     };
 
