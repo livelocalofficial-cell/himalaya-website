@@ -90,7 +90,7 @@
             currentPage = "blog.html";
         }
         if (currentPage === "details.html") {
-            currentPage = "experience.html";
+            currentPage = "explore.html";
         }
 
         var pageAliases = {

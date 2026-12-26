@@ -560,7 +560,7 @@
         var backLink = document.getElementById("journey-back-link");
         if (backLink) {
             backLink.href = item.type === "stay" ? "stays.html#stays" :
-                item.type === "package" ? "package.html#packages" : "experience.html#experiences";
+                item.type === "package" ? "package.html#packages" : "explore.html#experiences";
             backLink.textContent = item.type === "stay" ? "← Back to stays" :
                 item.type === "package" ? "← Back to packages" : "← Back to experiences";
         }

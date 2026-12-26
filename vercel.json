@@ -3,10 +3,12 @@
   "trailingSlash": false,
   "redirects": [
     { "source": "/blog", "destination": "/journal", "permanent": true },
-    { "source": "/blog.html", "destination": "/journal", "permanent": true }
+    { "source": "/blog.html", "destination": "/journal", "permanent": true },
+    { "source": "/experience", "destination": "/explore", "permanent": true },
+    { "source": "/experience.html", "destination": "/explore", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/explore", "destination": "/experience.html" },
+    { "source": "/explore", "destination": "/explore.html" },
     { "source": "/journeys", "destination": "/package.html" },
     { "source": "/our-story", "destination": "/about.html" },
     { "source": "/sitemap", "destination": "/sitemap.html" },
