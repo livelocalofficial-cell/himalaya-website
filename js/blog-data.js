@@ -85,7 +85,7 @@
         "<p>At Live Local Himalaya, we believe some of the best travel experiences happen when you slow down.</p>",
         "<p>Discover forest trails, village paths and peaceful mountain surroundings through nature-focused experiences.</p>",
         "<div class=\"article-cta-box\">",
-        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=experience&amp;slug=nature-walks\">Nature Walks &amp; Forest Trails</a>.</p>",
+        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=explore&amp;slug=nature-walks\">Nature Walks &amp; Forest Trails</a>.</p>",
         "<p class=\"article-cta-text\">Plan your next nature experience and discover the quieter side of the mountains.</p>",
         "<a class=\"article-cta-link\" href=\"plan-trip.html\">Plan Your Nature Experience →</a>",
         "</div>"
@@ -150,7 +150,7 @@
         "<h3>Look Up and Experience Something Different</h3>",
         "<p>The mountains offer beautiful experiences beyond daytime sightseeing. Sometimes, all you need to do is pause, look at the sky and appreciate the silence.</p>",
         "<div class=\"article-cta-box\">",
-        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=experience&amp;slug=stargazing\">Stargazing Nights</a>.</p>",
+        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=explore&amp;slug=stargazing\">Stargazing Nights</a>.</p>",
         "<p class=\"article-cta-text\">Plan a mountain stay and experience the beauty of a Himalayan night sky.</p>",
         "<a class=\"article-cta-link\" href=\"plan-trip.html\">Plan Your Mountain Stay →</a>",
         "</div>"
@@ -217,7 +217,7 @@
         "<p>At Live Local Himalaya, our long-stay concept focuses on connecting remote workers with local mountain life.</p>",
         "<p>Explore 15-day, 20-day and 30-day stay possibilities, subject to accommodation and connectivity availability.</p>",
         "<div class=\"article-cta-box\">",
-        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=experience&amp;slug=remote-work\">Remote Work in the Himalayas</a>.</p>",
+        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=explore&amp;slug=remote-work\">Remote Work in the Himalayas</a>.</p>",
         "<p class=\"article-cta-text\">Tell us your work requirements, preferred destination and stay duration so we can help you explore suitable options.</p>",
         "<a class=\"article-cta-link\" href=\"plan-trip.html\">Plan Your Workation →</a>",
         "</div>"
@@ -285,7 +285,7 @@
         "<h3>Experience Kumaon Beyond Sightseeing</h3>",
         "<p>At Live Local Himalaya, we believe travelling is about more than visiting beautiful places. It is also about understanding local communities, traditions and everyday life.</p>",
         "<div class=\"article-cta-box\">",
-        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=experience&amp;slug=local-village-stays\">Village Stays &amp; Local Experiences</a>.</p>",
+        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=explore&amp;slug=local-village-stays\">Village Stays &amp; Local Experiences</a>.</p>",
         "<p class=\"article-cta-text\">Plan your Kumaon village experience and discover the local side of Uttarakhand.</p>",
         "<a class=\"article-cta-link\" href=\"plan-trip.html\">Plan Your Kumaon Experience →</a>",
         "</div>"
@@ -360,7 +360,7 @@
         "<p>At Live Local Himalaya, we believe local food is an essential part of the travel experience.</p>",
         "<p>Explore mountain destinations not just through their landscapes but also through their kitchens, traditions and people.</p>",
         "<div class=\"article-cta-box\">",
-        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=experience&amp;slug=local-village-stays\">Village Stays &amp; Local Experiences</a>.</p>",
+        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=explore&amp;slug=local-village-stays\">Village Stays &amp; Local Experiences</a>.</p>",
         "<p class=\"article-cta-text\">Plan a Himalayan stay and discover the regional flavours of mountain life.</p>",
         "<a class=\"article-cta-link\" href=\"plan-trip.html\">Plan Your Himalayan Stay →</a>",
         "</div>"
@@ -433,7 +433,7 @@
         "<p>The high Himalayas of Uttarakhand offer more than scenic views. They offer opportunities to understand mountain communities, traditional lifestyles and the relationship between people and nature.</p>",
         "<p>At Live Local Himalaya, we want travellers to discover these places through meaningful experiences, local connections and responsible travel.</p>",
         "<div class=\"article-cta-box\">",
-        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=experience&amp;slug=local-village-stays\">Himalayan Village Stays &amp; Local Experiences</a>.</p>",
+        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=explore&amp;slug=local-village-stays\">Himalayan Village Stays &amp; Local Experiences</a>.</p>",
         "<p class=\"article-cta-text\">Explore Uttarakhand's high Himalayan regions and experience mountain life beyond ordinary sightseeing.</p>",
         "<a class=\"article-cta-link\" href=\"plan-trip.html\">Plan Your Uttarakhand Journey →</a>",
         "</div>"
@@ -508,7 +508,7 @@
         "<p>Learning about sacred groves offers a way to understand how beliefs, community identity and environmental responsibility can come together.</p>",
         "<p>At Live Local Himalaya, we believe responsible travel includes learning about local traditions and respecting the places and people that make each destination unique.</p>",
         "<div class=\"article-cta-box\">",
-        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=experience&amp;slug=local-village-stays\">Local Culture &amp; Village Experiences</a>.</p>",
+        "<p class=\"article-related-exp\"><strong>Related Experience:</strong> <a href=\"details.html?type=explore&amp;slug=local-village-stays\">Local Culture &amp; Village Experiences</a>.</p>",
         "<p class=\"article-cta-text\">Discover Himalayan culture through meaningful travel, local stories and respectful community experiences.</p>",
         "<a class=\"article-cta-link\" href=\"plan-trip.html\">Explore Cultural Experiences →</a>",
         "</div>"

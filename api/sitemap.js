@@ -114,7 +114,7 @@ module.exports = async function handler(req, res) {
 
   EXPERIENCE_SLUGS.forEach(function (slug) {
     nodes.push(
-      buildUrlNode(`${base}/details?type=experience&slug=${encodeURIComponent(slug)}`, DEFAULT_LASTMOD, "monthly", "0.8")
+      buildUrlNode(`${base}/details?type=explore&slug=${encodeURIComponent(slug)}`, DEFAULT_LASTMOD, "monthly", "0.8")
     );
   });
 

@@ -491,15 +491,23 @@
     }
 
     function start() {
-        var item = journeys[getParameter("slug")];
-        var type = getParameter("type");
+        var slug = getParameter("slug");
+        var item = journeys[slug];
+        var rawType = getParameter("type");
+        var normalizedType = rawType === "explore" ? "experience" : rawType;
+        var displayType = rawType === "experience" ? "explore" : rawType;
         var page = document.getElementById("journey-detail");
         var error = document.getElementById("journey-error");
 
-        if (!item || item.type !== type) {
+        if (!item || item.type !== normalizedType) {
             if (page) page.hidden = true;
             if (error) error.hidden = false;
             return;
+        }
+
+        if (rawType === "experience" && window.history && window.history.replaceState) {
+            var updatedSearch = "?type=explore&slug=" + encodeURIComponent(slug);
+            window.history.replaceState(null, "", window.location.pathname + updatedSearch + window.location.hash);
         }
 
         var title = item.seoTitle || (item.title + " | Live Local Himalaya");
@@ -508,7 +516,7 @@
             description = description.slice(0, 157).replace(/\s+\S*$/, "") + "…";
         }
         var canonical = window.location.origin + window.location.pathname +
-            "?type=" + encodeURIComponent(type) + "&slug=" + encodeURIComponent(getParameter("slug"));
+            "?type=" + encodeURIComponent(displayType) + "&slug=" + encodeURIComponent(slug);
         var imageUrl = new URL(item.image, window.location.href).href;
 
         document.title = title;
@@ -562,7 +570,7 @@
             backLink.href = item.type === "stay" ? "stays.html#stays" :
                 item.type === "package" ? "package.html#packages" : "explore.html#experiences";
             backLink.textContent = item.type === "stay" ? "← Back to stays" :
-                item.type === "package" ? "← Back to packages" : "← Back to experiences";
+                item.type === "package" ? "← Back to packages" : "← Back to explore";
         }
 
         var gallery = document.getElementById("journey-gallery");

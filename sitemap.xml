@@ -58,49 +58,49 @@
 
   <!-- Curated Experiences -->
   <url>
-    <loc>https://himalayawebsite.vercel.app/details?type=experience&amp;slug=local-village-stays</loc>
+    <loc>https://himalayawebsite.vercel.app/details?type=explore&amp;slug=local-village-stays</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himalayawebsite.vercel.app/details?type=experience&amp;slug=nature-walks</loc>
+    <loc>https://himalayawebsite.vercel.app/details?type=explore&amp;slug=nature-walks</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himalayawebsite.vercel.app/details?type=experience&amp;slug=stargazing</loc>
+    <loc>https://himalayawebsite.vercel.app/details?type=explore&amp;slug=stargazing</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himalayawebsite.vercel.app/details?type=experience&amp;slug=remote-work</loc>
+    <loc>https://himalayawebsite.vercel.app/details?type=explore&amp;slug=remote-work</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himalayawebsite.vercel.app/details?type=experience&amp;slug=tirthan-local-life</loc>
+    <loc>https://himalayawebsite.vercel.app/details?type=explore&amp;slug=tirthan-local-life</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himalayawebsite.vercel.app/details?type=experience&amp;slug=spiti-high-himalayas</loc>
+    <loc>https://himalayawebsite.vercel.app/details?type=explore&amp;slug=spiti-high-himalayas</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himalayawebsite.vercel.app/details?type=experience&amp;slug=kinnaur-food-culture</loc>
+    <loc>https://himalayawebsite.vercel.app/details?type=explore&amp;slug=kinnaur-food-culture</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himalayawebsite.vercel.app/details?type=experience&amp;slug=uttarakhand-village-day</loc>
+    <loc>https://himalayawebsite.vercel.app/details?type=explore&amp;slug=uttarakhand-village-day</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
